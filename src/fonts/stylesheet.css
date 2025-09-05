@@ -1,0 +1,18 @@
+@font-face {
+    font-family: 'DymaxionScript';
+    src: url('DymaxionScript.woff2') format('woff2'),
+        url('DymaxionScript.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'FortySecondStreetHB';
+    src: url('FortySecondStreetHB.woff2') format('woff2'),
+        url('FortySecondStreetHB.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
