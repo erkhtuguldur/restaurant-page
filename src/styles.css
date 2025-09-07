@@ -85,14 +85,13 @@ nav>button:hover{
 
 .card{
     background-color: rgb(255, 255, 255,0.2);
-    /* border: solid rgba(255, 255, 255, 0.5) 5px; */
     width: 40%;
     padding: 3%;
     border-radius: 30px;
     backdrop-filter: blur(10px);
 }
 
-#name{
+#name,#abtTitle{
     width: 75%;
     height: 2rem;
     display: flex;
@@ -189,4 +188,15 @@ footer{
     align-items: center;
     font-size: 1.1rem;
     font-weight: 400;
+}
+
+#abtUs{
+    box-sizing: border-box;
+    width: 75%;
+    height: 60%;
+    padding: 3%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.3rem;
 }
