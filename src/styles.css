@@ -29,7 +29,6 @@ a{
 }
 
 body{
-    background-color: rgb(0, 0, 0);
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -76,7 +75,6 @@ nav>button:hover{
     width: 50vw;
     background-color: rgba(255, 255, 255, 0.2);
     backdrop-filter: blur(10px);
-    border: solid black 1px;
     border-radius: 30px;
     display: flex;
     flex-direction: column;
@@ -86,7 +84,7 @@ nav>button:hover{
 }
 
 .card{
-    background-color: rgb(255, 255, 255,0.4);
+    background-color: rgb(255, 255, 255,0.2);
     /* border: solid rgba(255, 255, 255, 0.5) 5px; */
     width: 40%;
     padding: 3%;
@@ -128,4 +126,67 @@ footer{
     justify-content: center;
     align-items: center;
     backdrop-filter: blur(10px);
+}
+
+.selected{
+    background-color: rgba(255, 255, 255, 0);
+    color: white;
+}
+
+.menuPic{
+    min-height: 150px;
+    min-width: 150px;
+    background-size: cover;
+    border-radius: 20px;
+}
+
+#menuItem1{
+    background-image: url(./assets/pickles.png);
+}
+
+#menuItem2{
+    background-image: url(./assets/burger.png);
+}
+
+#menuItem3{
+    background-image: url(./assets/meatloaf.png);
+}
+
+#menuItem4{
+    background-image: url(./assets/applepie.png);
+}
+
+.menuItem{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgba(255, 255, 255, 0.2);
+    width: 80%;
+    gap: 30px;
+    border-radius: 20px;
+}
+
+.itemDescription{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.descComponent{
+    min-height: 36px;
+    padding-right: 20px;
+    display: flex;
+    align-items: flex-end;
+}
+
+.itemName{
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.itemPrice{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    font-size: 1.1rem;
+    font-weight: 400;
 }
